@@ -1,0 +1,20 @@
+<resources>
+
+    <!-- Brand / Accent -->
+    <color name="primary">#4F9CF9</color>       <!-- Soft Blue -->
+    <color name="secondary">#22C55E</color>     <!-- Green Accent -->
+    <color name="error">#EF4444</color>         <!-- Red -->
+
+    <!-- Backgrounds -->
+    <color name="background">#0F172A</color>    <!-- Deep Navy -->
+    <color name="surface">#111827</color>       <!-- Cards / Inputs -->
+
+    <!-- Text -->
+    <color name="textPrimary">#E5E7EB</color>    <!-- Main Text -->
+    <color name="textSecondary">#9CA3AF</color>  <!-- Muted Text -->
+
+    <!-- UI Elements -->
+    <color name="divider">#1F2937</color>
+    <color name="icon">#CBD5E1</color>
+
+</resources>

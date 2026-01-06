@@ -1,0 +1,11 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">SkyCast</string>
+
+    <!-- Common UI strings -->
+    <string name="enter_city">Enter city</string>
+    <string name="get_weather">Get Weather</string>
+    <string name="network_error">❌ Network error</string>
+    <string name="city_not_found">⚠️ City not found</string>
+    <string name="parsing_error">Parsing error</string>
+</resources>
